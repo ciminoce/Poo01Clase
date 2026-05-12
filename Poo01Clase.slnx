@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/01/">
+    <Project Path="Poo01.Consola/Poo01.Consola.csproj" />
+    <Project Path="Poo01.Entidades/Poo01.Entidades.csproj" />
+  </Folder>
+  <Folder Name="/05/">
+    <Project Path="Poo05.Entidades/Poo05.Entidades.csproj" />
+  </Folder>
+</Solution>
